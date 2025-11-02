@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+html,
+body {
+    @apply overflow-x-hidden;
+}
+
+input:focus {
+    @apply outline-none;
+}
+
+@theme {
+    --font-family-inter: Inter, system-ui, sans-serif;
+    --font-family-montserrat: 'Montserrat', system-ui, sans-serif;
+}
+
+@layer base {
+    :root {
+        font-family: var(--font-family-inter);
+    }
+}
+
+@layer utilities {
+    .font-inter {
+        font-family: var(--font-family-inter);
+    }
+
+    .font-montserrat {
+        font-family: var(--font-family-montserrat);
+    }
+}

@@ -1,0 +1,6 @@
+export { default as Navigation } from './Navigation'
+export { default as Breadcrumbs } from './Breadcrumbs'
+export { default as ProductHero } from './ProductHero'
+export { default as Accordion } from './Accordion'
+export { default as RelatedProducts } from './RelatedProducts'
+export { default as Footer } from './Footer'
